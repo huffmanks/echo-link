@@ -64,7 +64,7 @@ ECHOLINK_RELEASE_VERSION=latest
 
 # --- LINKDING ---
 # see https://linkding.link/options/#ld_csrf_trusted_origins
-LD_CSRF_TRUSTED_ORIGINS=http://localhost:3002,https://echo.lan.domain.com
+LD_CSRF_TRUSTED_ORIGINS=http://localhost:9090,https://link.lan.domain.com
 
 LD_SUPERUSER_NAME=admin
 LD_SUPERUSER_PASSWORD=password
